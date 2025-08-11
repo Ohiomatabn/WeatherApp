@@ -1,0 +1,72 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html{
+  font-size: 10px;
+}
+
+body{
+  font-family: Arial;
+}
+
+.container{
+  width: 80%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cover{
+  background: #dafff4;
+  padding: 2rem;
+  border-radius: .5rem;
+  margin-top: 5rem;
+}
+
+h1{
+  font-size: 3rem;
+  text-align: center;
+  padding: 1rem 0 2rem 0;
+}
+
+input{
+  background: transparent;
+  padding: .5rem 1rem;
+  border: 1px solid black;
+  outline: none;
+  border-radius: 5rem 0 0 5rem;
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+input:focus{
+  box-shadow: 0 0 0 0 2px rgba(0 0 0)
+}
+
+button{
+  background: transparent;
+  padding: .5rem 1rem;
+  border: 1px solid black;
+  border-radius: 0 5rem 5rem 0;
+  font-size: 1.5rem;
+  margin-left: -.3rem;
+}
+
+#weather-info{
+  font-size: 1.8rem;
+  font-weight: bold;
+  padding: 1rem 0 2rem 0;
+}
+
+#weather-info p{
+  padding: .3rem 0;
+}
+
+.p{
+  font-size: 1.5rem;
+  text-align: center;
+}
