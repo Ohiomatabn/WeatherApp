@@ -10,7 +10,7 @@ async function getLocation(){
     const data = await response.json();
     fetchWeather(data.coord.lat, data.coord.lon, input.value)
   } catch (err){
-    alert(err)
+    alert('City not found or internet connection interupted')
   }
 }
 async function fetchWeather(lat, lon, city){
